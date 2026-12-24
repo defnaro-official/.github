@@ -1,3 +1,0 @@
-# Defnaro
-
-Defnaro builds software.
